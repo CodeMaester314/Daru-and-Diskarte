@@ -33,7 +33,7 @@ export default function DaruDiskarteLandingPage() {
     },
     {
       title: "Leverage the Crisis",
-      body: "Crisis is not just danger — it is mispriced opportunity. When others hesitate, competition drops. Attention shifts. Needs change. If you can adapt faster than the average person, you gain an unfair advantage.",
+      body: "Crisis is not just danger. It is mispriced opportunity. When others hesitate, competition drops. Attention shifts. Needs change. If you can adapt faster than the average person, you gain an unfair advantage.",
     },
   ];
 
@@ -72,7 +72,7 @@ export default function DaruDiskarteLandingPage() {
                 For people who hustle with <span className="text-amber-300">heart</span> and move with <span className="text-orange-300">strategy</span>.
               </h1>
               <p className="mt-6 max-w-2xl text-lg leading-8 text-stone-300 md:text-xl">
-                A lifestyle blog for builders, dreamers, and comeback stories — packed with motivational fuel to <strong>Daru</strong>, practical wisdom to <strong>Diskarte</strong>, and proof that rising is possible. In times of crisis, while others freeze, this is where the bold reposition, adapt, and quietly move ahead.
+                A lifestyle blog for builders, dreamers, and comeback stories. Packed with motivational fuel to <strong>Daru</strong>, practical wisdom to <strong>Diskarte</strong>, and proof that rising is possible. In times of crisis, while others freeze, this is where the bold reposition, adapt, and quietly move ahead.
               </p>
               <div className="mt-8 flex flex-wrap gap-4">
                 <a
@@ -128,7 +128,7 @@ export default function DaruDiskarteLandingPage() {
           {quotes.map((quote) => (
             <div key={quote.text} className="rounded-[28px] border border-white/10 bg-white/5 p-6 shadow-lg shadow-black/20">
               <p className="text-lg leading-8 text-stone-100">“{quote.text}”</p>
-              <p className="mt-4 text-sm font-medium tracking-wide text-amber-200">— {quote.author}</p>
+              <p className="mt-4 text-sm font-medium tracking-wide text-amber-200"> {quote.author}</p>
             </div>
           ))}
         </div>
@@ -140,7 +140,7 @@ export default function DaruDiskarteLandingPage() {
             <p className="text-sm uppercase tracking-[0.25em] text-orange-300/80">Diskarte Section</p>
             <h2 className="mt-2 text-3xl font-black md:text-4xl">Real-life tips for making things happen</h2>
             <p className="mt-4 text-base leading-7 text-stone-300 md:text-lg">
-              Not just inspiration — practical moves for people building a better life with limited time, limited money, and unlimited determination.
+              Not just inspiration. Practical moves for people building a better life with limited time, limited money, and unlimited determination.
             </p>
           </div>
 
